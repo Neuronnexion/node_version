@@ -53,8 +53,10 @@ def sort_dict(node_dict, sorted_node_dict):
         # check if the version number has words in it
         try:
             testvers=int(node_dict["releases"][i]["version"].replace('.','')[1:])
+        # if it does, ignore it
         except ValueError:
             pass
+        # otherwise process as usual
         else:
             # get the major version for each version number (ie for "v20.7.2", get "v20")
             version_short=str(node_dict["releases"][i]["version"].split('.')[0])

@@ -6,7 +6,7 @@
                                   'node_version/rulesets/ruleset_node_version.py]},'
  'name': 'node_version',
  'title': 'Node version checker',
- 'version': '2.0.0',
+ 'version': '2.0.1',
  'version.min_required': '2.3.30',
- 'version.packaged': '2.4.16',
+ 'version.packaged': '2.5.24',
  'version.usable_until': None}
